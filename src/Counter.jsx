@@ -5,7 +5,7 @@ function Counter() {
     useEffect(()=>{
         const timer = setInterval(()=>{
             setCount((val)=>val+1);
-        },1000);
+        },400);
         return()=>clearInterval(timer);
     },[]);
 
